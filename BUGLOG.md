@@ -45,3 +45,48 @@
 - Outside venv: NOT active.
 - Inside venv: active.
 - VS Code Problems: No warnings or errors.
+
+## Task 01.4.BUG - Debug Lab
+
+### Bug 1: Incorrect gitignore
+
+- Problem: .env and .venv were added to Git.
+- Cause: The ignore rules were incorrect.
+- Fix: Corrected the rules in .gitignore.
+- Result: Sensitive and unnecessary files are ignored.
+
+### Bug 2: Incorrect staging order
+
+- Problem: Unwanted files were staged.
+- Cause: git add ran before creating .gitignore.
+- Fix: Created .gitignore before git add.
+- Result: Unwanted files are not staged.
+
+### Bug 3: Commit message
+
+- Problem: Commit failed when the message contained spaces.
+- Cause: $msg was not quoted.
+- Fix: Changed $msg to "$msg".
+- Result: Commit works with multi-word messages.
+
+### Bug 4: Wrong branch
+
+- Problem: Push failed.
+- Cause: The script used master instead of main.
+- Fix: Changed master to main.
+- Result: Push works correctly.
+
+### Bug 5: Incorrect error handling
+
+- Problem: The script printed saved even after an error.
+- Cause: The script did not stop when a command failed.
+- Fix: Added set -euo pipefail.
+- Result: The script stops when an error occurs.
+
+### Test Results
+
+- Before fixing: Four FAIL messages.
+- After fixing: No FAIL messages.
+- Commit and push worked correctly.
+- Push failure test: Exit code 128.
+- The saved message was not displayed after failure.
