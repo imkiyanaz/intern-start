@@ -2,3 +2,4 @@ One morning I decided to learn Git.
 I opened my laptop and wrote my first program.
 My program had a few errors.
 I found and fixed them.
+Finally, I saved my progress using Git.
