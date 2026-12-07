@@ -1,0 +1,11 @@
+          DiapaZon Cafe           
+==================================
+Host        : [Sara Ahmadi]
+Bill        :      1,250,000
+Tip 10%     :        125,000
+Total       :      1,375,000
+People      :              3
+Each pays   :        459,000
+Collected   :      1,377,000
+Initials    : [SA]
+==================================

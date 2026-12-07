@@ -90,3 +90,31 @@
 - Commit and push worked correctly.
 - Push failure test: Exit code 128.
 - The saved message was not displayed after failure.
+
+## Day 5 - Cafe Bill Debug Lab
+
+### Bug 1: Host name
+- Symptom: The host name had extra spaces and lowercase letters.
+- Root cause: The result of strip() and title() was not saved.
+- Fix: Assigned the cleaned name back to host.
+
+### Bug 2: Share calculation
+- Symptom: Each person paid too much.
+- Root cause: Division happened before addition.
+- Fix: Added parentheses around bill + tip.
+
+### Bug 3: Rounding
+- Symptom: The amount was rounded down instead of up.
+- Root cause: Floor division was used.
+- Fix: Used math.ceil() to round up to the nearest 1000.
+
+### Bug 4: Initials
+- Symptom: Incorrect initials were displayed.
+- Root cause: The first and last characters were selected instead of the first letters of the words.
+- Fix: Used split() and selected the first letter of the first and last words.
+
+### Test results
+- Golden output test: Passed.
+- Single-word name test: Passed.
+- Collected amount is not less than Total in both tests.
+- Temporary debug prints removed.
