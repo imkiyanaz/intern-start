@@ -1,0 +1,12 @@
+sentence = input("Sentence: ")
+words = sentence.split()
+
+print(f"chars (with spaces) : {len(sentence)}")
+print(f"chars (no spaces)   : {len(sentence.replace(' ', ''))}")
+print(f"words               : {len(words)}")
+print(f"upper               : {sentence.upper()}")
+print(f"reversed            : {sentence[::-1]}")
+print(f"count of 'a'        : {sentence.lower().count('a')}")
+print(f"slug                : {'_'.join(sentence.lower().split())}")
+print(f"first / last word   : {words[0]} / {words[-1]}")
+print(f"mentions python     : {'python' in sentence.lower().split()}")
