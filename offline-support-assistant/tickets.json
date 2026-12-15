@@ -1,1 +1,26 @@
-[]
+[
+    {
+        "id": 1,
+        "title": "Login problem",
+        "description": "I cannot login the website",
+        "status": "Open"
+    },
+    {
+        "id": 2,
+        "title": "Submit button issue",
+        "description": "The submit button does not respond",
+        "status": "Open"
+    },
+    {
+        "id": 3,
+        "title": "Video playback issue",
+        "description": "The lesson video does not load",
+        "status": "Open"
+    },
+    {
+        "id": 4,
+        "title": "Exercise loading issue",
+        "description": "The exercise page does not load",
+        "status": "Open"
+    }
+]
