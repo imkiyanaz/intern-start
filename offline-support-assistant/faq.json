@@ -1,0 +1,62 @@
+[
+    {
+        "id": 1,
+        "question": "What is a Git commit?",
+        "answer": "A commit records a snapshot of staged changes.",
+        "keywords": ["git", "commit", "snapshot"]
+    },
+    {
+        "id": 2,
+        "question": "What does git add do?",
+        "answer": "It stages changes for the next commit.",
+        "keywords": ["git", "add", "staging"]
+    },
+    {
+        "id": 3,
+        "question": "What does git push do?",
+        "answer": "It uploads local commits to a remote repository.",
+        "keywords": ["git", "push", "github"]
+    },
+    {
+        "id": 4,
+        "question": "What does git status do?",
+        "answer": "It shows the current state of the working directory and staging area.",
+        "keywords": ["git", "status"]
+    },
+    {
+        "id": 5,
+        "question": "What is a variable in Python?",
+        "answer": "A variable is a name that refers to a value.",
+        "keywords": ["python", "variable"]
+    },
+    {
+        "id": 6,
+        "question": "What is a Python list?",
+        "answer": "A list is an ordered and mutable collection of items.",
+        "keywords": ["python", "list"]
+    },
+    {
+        "id": 7,
+        "question": "What is a Python dictionary?",
+        "answer": "A dictionary stores data as key-value pairs.",
+        "keywords": ["python", "dictionary", "dict"]
+    },
+    {
+        "id": 8,
+        "question": "What is a function in Python?",
+        "answer": "A function is a reusable block of code.",
+        "keywords": ["python", "function", "def"]
+    },
+    {
+        "id": 9,
+        "question": "What does the cd command do?",
+        "answer": "It changes the current working directory.",
+        "keywords": ["linux", "terminal", "cd"]
+    },
+    {
+        "id": 10,
+        "question": "What does the ls command do?",
+        "answer": "It lists files and directories.",
+        "keywords": ["linux", "terminal", "ls"]
+    }
+]
